@@ -1,0 +1,50 @@
+{
+  "dataset_samples": 25000,
+  "test_samples": 5000,
+  "test_anomalies": 75,
+  "roc_auc": 0.9982,
+  "pr_auc": 0.9541,
+  "precision": 0.8553,
+  "recall": 0.8667,
+  "f1_score": 0.8609,
+  "ablation": {
+    "isolation_forest_only": {
+      "roc_auc": 0.9742,
+      "pr_auc": 0.5962,
+      "precision": 0.5479,
+      "recall": 0.5333,
+      "f1_score": 0.5405
+    },
+    "autoencoder_only": {
+      "roc_auc": 0.9962,
+      "pr_auc": 0.9444,
+      "precision": 0.9265,
+      "recall": 0.84,
+      "f1_score": 0.8811
+    },
+    "hybrid_ensemble": {
+      "roc_auc": 0.9982,
+      "pr_auc": 0.9541,
+      "precision": 0.8553,
+      "recall": 0.8667,
+      "f1_score": 0.8609
+    }
+  },
+  "confusion_matrix": {
+    "tn": 4914,
+    "fp": 11,
+    "fn": 10,
+    "tp": 65
+  },
+  "threshold": 3.8231,
+  "ae_inference_p50_ms": 0.657,
+  "ae_inference_p99_ms": 1.25,
+  "calibration": {
+    "ae_mean": 0.3089308440685272,
+    "ae_std": 0.12108179181814194,
+    "if_mean": 0.4478338867091385,
+    "if_std": 0.03261399121110601,
+    "ae_weight": 0.65,
+    "threshold": 3.823128745076808
+  }
+}
